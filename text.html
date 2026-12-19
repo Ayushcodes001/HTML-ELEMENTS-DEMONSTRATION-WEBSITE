@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstration of HTML headings, paragraphs, text formatting, special characters and lists.">
+  <title>Text and List Elements - HTML Elements Demonstration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Text and List Elements</h1>
+    <p>This page shows headings, paragraphs, text formatting and lists.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="text.html">Text and Lists</a>
+    <a href="media.html">Links and Media</a>
+    <a href="elements.html">Tables, Forms and Semantic HTML</a>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Contents of this page</h2>
+      <ul>
+        <li><a href="#headings">Headings and Paragraphs</a></li>
+        <li><a href="#formatting">Text Formatting</a></li>
+        <li><a href="#special">Special Characters</a></li>
+        <li><a href="#lists">Lists</a></li>
+        <li><a href="#blockinline">Block and Inline Elements</a></li>
+      </ul>
+    </section>
+
+    <section id="headings">
+      <h2>Headings and Paragraphs</h2>
+      <p>HTML has six heading levels. h1 is the biggest and h6 is the smallest.</p>
+      <h1>This is Heading 1</h1>
+      <h2>This is Heading 2</h2>
+      <h3>This is Heading 3</h3>
+      <h4>This is Heading 4</h4>
+      <h5>This is Heading 5</h5>
+      <h6>This is Heading 6</h6>
+      <hr>
+      <p>This is a paragraph. A paragraph is a block of text. The p tag is used to write it.</p>
+      <p>This is the second paragraph. Each paragraph starts on a new line.</p>
+      <p>Line break example:<br>This is line one.<br>This is line two.</p>
+      <p>The line above and below this paragraph is a horizontal line made using the hr tag.</p>
+      <hr>
+    </section>
+
+    <section id="formatting">
+      <h2>Text Formatting</h2>
+      <p>This is <strong>strong text</strong> (important text) and this is <b>bold text</b> (only looks bold).</p>
+      <p>This is <em>emphasised text</em> (stressed text) and this is <i>italic text</i> (only looks italic).</p>
+      <p>This is <u>underlined text</u>.</p>
+      <p>Superscript example: x<sup>2</sup> and 10<sup>3</sup>.</p>
+      <p>Subscript example: H<sub>2</sub>O and CO<sub>2</sub>.</p>
+    </section>
+
+    <section id="special">
+      <h2>HTML Entities and Special Characters</h2>
+      <p>Some characters have a special meaning in HTML, so we write them using entities.</p>
+      <table>
+        <tr><th>Character</th><th>Entity Code</th><th>Meaning</th></tr>
+        <tr><td>&lt;</td><td>&amp;lt;</td><td>Less than</td></tr>
+        <tr><td>&gt;</td><td>&amp;gt;</td><td>Greater than</td></tr>
+        <tr><td>&amp;</td><td>&amp;amp;</td><td>Ampersand</td></tr>
+        <tr><td>&copy;</td><td>&amp;copy;</td><td>Copyright</td></tr>
+        <tr><td>&reg;</td><td>&amp;reg;</td><td>Registered</td></tr>
+        <tr><td>&euro;</td><td>&amp;euro;</td><td>Euro sign</td></tr>
+        <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&amp;nbsp;</td><td>Non-breaking space</td></tr>
+      </table>
+    </section>
+
+    <section id="lists">
+      <h2>Lists</h2>
+
+      <h3>Ordered List (ol)</h3>
+      <p>Items are numbered.</p>
+      <ol>
+        <li>Open a text editor</li>
+        <li>Write the HTML code</li>
+        <li>Save the file as .html</li>
+        <li>Open it in a browser</li>
+      </ol>
+
+      <h3>Unordered List (ul)</h3>
+      <p>Items have bullet points.</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>Description List (dl, dt, dd)</h3>
+      <p>Each term (dt) has a description (dd).</p>
+      <dl>
+        <dt>HTML</dt>
+        <dd>The language used to build the structure of web pages.</dd>
+        <dt>CSS</dt>
+        <dd>The language used to style web pages.</dd>
+        <dt>Browser</dt>
+        <dd>A program such as Chrome that opens web pages.</dd>
+      </dl>
+    </section>
+
+    <section id="blockinline">
+      <h2>Block and Inline Elements</h2>
+      <p>Block elements start on a new line and take the full width. Examples: p, h1, div, ul.</p>
+      <p>Inline elements stay in the same line. Examples: a, strong, em, span.</p>
+      <div>This is a div. It is a block element.</div>
+      <div>This is another div. It starts on a new line.</div>
+      <p>Here <span>this is a span</span>, <strong>this is strong</strong> and <em>this is em</em>. All are inline, so they stay in one line.</p>
+    </section>
+
+    <section>
+      <h2>Links to Other Pages</h2>
+      <p>
+        <a href="index.html">Go to Home Page</a> |
+        <a href="media.html">Go to Links and Media Page</a> |
+        <a href="elements.html">Go to Tables, Forms and Semantic HTML Page</a> |
+        <a href="#headings">Go to top of Headings section</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+    <p>Topics covered: headings, paragraphs, text formatting, lists, special characters and links.</p>
+    <p>Made by AYUSH JOSHI | Graphic Era (Deemed to be University), Dehradun</p>
+  </footer>
+
+</body>
+</html>

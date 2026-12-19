@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstration of HTML tables, forms, validation messages and semantic HTML5 elements.">
+  <title>Tables, Forms and Semantic HTML - HTML Elements Demonstration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Tables, Forms and Semantic HTML</h1>
+    <p>This page shows a table, a form with validation and semantic HTML5 elements.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="text.html">Text and Lists</a>
+    <a href="media.html">Links and Media</a>
+    <a href="elements.html">Tables, Forms and Semantic HTML</a>
+  </nav>
+
+  <main>
+
+    <section id="table">
+      <h2>Table</h2>
+      <table>
+        <caption>Student Marks Table</caption>
+        <thead>
+          <tr>
+            <th rowspan="2">Subject</th>
+            <th colspan="2">Marks</th>
+          </tr>
+          <tr>
+            <th>Internal</th>
+            <th>External</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Web Design</td><td>25</td><td>60</td></tr>
+          <tr><td>Mathematics</td><td>22</td><td>55</td></tr>
+          <tr><td>English</td><td>24</td><td>58</td></tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>Total</td>
+            <td colspan="2">244</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="form">
+      <h2>Student Feedback Form</h2>
+      <form action="https://example.com/submit" method="post">
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+        <label for="phone">Phone (10 digits):</label><br>
+        <input type="text" id="phone" name="phone" placeholder="9876543210" pattern="[0-9]{10}" required><br>
+
+        <label for="date">Date:</label><br>
+        <input type="date" id="date" name="date"><br>
+
+        <label for="course">Course:</label><br>
+        <select id="course" name="course">
+          <option value="web">Introduction to Web Design</option>
+          <option value="maths">Mathematics</option>
+          <option value="english">English</option>
+        </select><br>
+
+        <label for="rating">Rating (1 to 10):</label><br>
+        <input type="range" id="rating" name="rating" min="1" max="10"><br>
+
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="30" placeholder="Write your feedback here"></textarea><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section id="validation">
+      <h2>Sample Validation Messages</h2>
+      <p>These messages are shown when a form is filled wrongly or left empty.</p>
+      <ul>
+        <li>Name field empty: Please enter your name.</li>
+        <li>Email written wrongly: Please enter a valid email.</li>
+        <li>Phone number has fewer than 10 digits: Please enter exactly 10 digits.</li>
+        <li>Any required field left empty: This field is required.</li>
+      </ul>
+    </section>
+
+    <section id="accessibility">
+      <h2>Accessible Labels and Image Descriptions</h2>
+      <p>Every input in the form above has a label connected to it using the for and id attributes. Screen readers read the label aloud, and clicking the label selects the input.</p>
+      <p>Every image has an alt text so that blind users and slow connections can still understand the picture.</p>
+      <p>Every page has a meaningful title, so users know which page they are on.</p>
+      <img src="images/sample.jpg" alt="A simple blue and green landscape with a sun" width="200">
+    </section>
+
+    <section id="semantic">
+      <h2>Semantic HTML5 Elements</h2>
+      <p>Semantic elements describe the meaning of each part of the page. This page itself uses header, nav, main, section and footer.</p>
+
+      <article>
+        <h3>Article</h3>
+        <p>An article is a complete piece of content that can stand alone, such as a news story or blog post.</p>
+      </article>
+
+      <aside>
+        <h3>Aside</h3>
+        <p>An aside holds extra information related to the main content, like a side note.</p>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+    <p>Topics covered: tables, forms, validation, accessible labels and semantic HTML5.</p>
+    <p>Made by AYUSH JOSHI | Graphic Era (Deemed to be University), Dehradun</p>
+  </footer>
+
+</body>
+</html>

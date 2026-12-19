@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstration of HTML links, images, audio, video and embedded content.">
+  <title>Links, Images and Multimedia - HTML Elements Demonstration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Links, Images and Multimedia</h1>
+    <p>This page shows links, images, audio, video and embedded content.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="text.html">Text and Lists</a>
+    <a href="media.html">Links and Media</a>
+    <a href="elements.html">Tables, Forms and Semantic HTML</a>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Contents of this page</h2>
+      <ul>
+        <li><a href="#links">Links</a></li>
+        <li><a href="#images">Images</a></li>
+        <li><a href="#audio">Audio</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#embed">Embedded Content</a></li>
+      </ul>
+    </section>
+
+    <section id="links">
+      <h2>Links (Anchor Tag)</h2>
+      <p>Absolute link (full web address): <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia</a></p>
+      <p>Relative link (to a file in our own website): <a href="index.html">Go to Home Page</a></p>
+      <p>Internal page link (to a section on the same page): <a href="#embed">Jump to Embedded Content</a></p>
+      <p>Link to another page and its section: <a href="text.html#lists">Go to Lists on the Text page</a></p>
+    </section>
+
+    <section id="images">
+      <h2>Images</h2>
+      <p>The img tag shows a picture. The alt text describes the picture if it cannot be loaded and helps screen readers.</p>
+      <figure>
+        <img src="images/sample.jpg" alt="A simple blue and green landscape with a sun" width="400">
+        <figcaption>Figure 1: A sample image shown with a caption.</figcaption>
+      </figure>
+    </section>
+
+    <section id="audio">
+      <h2>Audio</h2>
+      <figure>
+        <audio controls>
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+          Sorry, the audio could not be loaded. Your browser may not support audio or the file is not available.
+        </audio>
+        <figcaption>Audio 1: A sample sound clip with play controls.</figcaption>
+      </figure>
+    </section>
+
+    <section id="video">
+      <h2>Video</h2>
+      <figure>
+        <video controls width="400">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Sorry, the video could not be loaded. Your browser may not support video or the file is not available.
+        </video>
+        <figcaption>Video 1: A sample video of a flower with play controls.</figcaption>
+      </figure>
+    </section>
+
+    <section id="embed">
+      <h2>Embedded Content (iframe)</h2>
+      <p>An iframe shows another web page or a map inside our page.</p>
+      <figure>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=77.9%2C30.25%2C78.15%2C30.4&amp;layer=mapnik" width="500" height="300" title="Map of Dehradun">
+          Sorry, the embedded map could not be loaded.
+        </iframe>
+        <figcaption>Map 1: An embedded map of Dehradun using iframe.</figcaption>
+      </figure>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+    <p>Topics covered: links, images, alt text, figure, audio, video and iframe.</p>
+    <p>Made by AYUSH JOSHI | Graphic Era (Deemed to be University), Dehradun</p>
+  </footer>
+
+</body>
+</html>
